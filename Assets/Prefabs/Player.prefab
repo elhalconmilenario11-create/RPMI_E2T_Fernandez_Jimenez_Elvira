@@ -154,5 +154,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerDetector
   detectionRange: 2
   playerMaterial: {fileID: 2100000, guid: c90525054113ceb4c9f24bf5daf3f0e9, type: 2}
-  highlightColor: {r: 1, g: 1, b: 1, a: 1}
-  highlightDuration: 0.25
+  highlightColor: {r: 0.7236116, g: 0.9456563, b: 0.9528302, a: 1}
